@@ -12,8 +12,10 @@
 * [ ] Selenium
 
 ## Writen in JVM languages
+* [ ] Cassandra
 * [ ] Kafka
 * [ ] ElasticSearch
+* [ ] Jenkins
 
 ## JS
 * [ ] Angular
