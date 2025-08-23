@@ -10,6 +10,7 @@
 * [ ] JPA/Hibernate
 * [ ] gRPC
 * [ ] Selenium
+* [ ] Camunda
 
 ## Writen in JVM languages
 * [ ] Cassandra
@@ -23,6 +24,7 @@
 * [ ] Cypress
 * [ ] Protractor
 * [ ] Jasmin
+* [ ] Grafana
 
 ## Other
 * [ ] MongoDB
