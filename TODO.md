@@ -2,3 +2,4 @@
 * [ ] Use Redis
 * [ ] Use Quarkus
 * [ ] Groovy?
+* [ ] RabbitMQ
