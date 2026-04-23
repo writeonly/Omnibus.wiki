@@ -1,2 +1,2 @@
-- React for Users
-- Angular for Admin
+- for Users - React and next.js
+- for Admin - Angular and nest.js
