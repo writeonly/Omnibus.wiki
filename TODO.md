@@ -3,6 +3,7 @@
 * [ ] Tests
 * [ ] DDD 
 * [ ] BDD
+* [ ] React 
 * [ ] Testcontainers
 * [ ] Liquidbase vs flyway???
 * [ ] gRPC
@@ -17,5 +18,4 @@
 * [ ] CQRS
 * [ ] Neo4j
 * [ ] GraphQL
-* [ ] React 
 * [ ] React Native
