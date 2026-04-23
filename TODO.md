@@ -1,7 +1,10 @@
-* [ ] Liquidbase vs flyway???
 * [ ] Kotlin linter
 * [ ] TypeScript Linter
+* [ ] Tests
+* [ ] DDD 
+* [ ] BDD
 * [ ] Testcontainers
+* [ ] Liquidbase vs flyway???
 * [ ] gRPC
 * [ ] Grafana
 * [ ] Redis
