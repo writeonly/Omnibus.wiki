@@ -19,3 +19,4 @@
 * [ ] Neo4j
 * [ ] GraphQL
 * [ ] React Native
+* [ ] Spring Cloud Function
