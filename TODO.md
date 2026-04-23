@@ -1,5 +1,6 @@
-* [ ] Use Testcontainers
-* [ ] Use Redis
-* [ ] Use Quarkus
-* [ ] Groovy?
+* [ ] Testcontainers
+* [ ] Redis
+* [ ] Quarkus
+* [ ] Groovy
 * [ ] RabbitMQ
+* [ ] MongoDB
