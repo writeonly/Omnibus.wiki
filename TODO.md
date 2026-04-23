@@ -1,3 +1,4 @@
+* [ ] Liquidbase vs flyway???
 * [ ] Kotlin linter
 * [ ] TypeScript Linter
 * [ ] Testcontainers
