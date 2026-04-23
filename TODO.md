@@ -14,3 +14,4 @@
 * [ ] Rancher
 * [ ] Groovy
 * [ ] ElasticSearch
+* [ ] CQRS
