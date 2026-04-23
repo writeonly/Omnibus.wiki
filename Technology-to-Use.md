@@ -15,7 +15,7 @@
 * [ ] Mockito
 * [ ] MapStruct
 * [ ] gRPC
-* [ ] REST API design (OpenAPI / Swagger)
+* [x] REST API design (OpenAPI / Swagger)
 
 ---
 
@@ -62,7 +62,7 @@
 ---
 
 ## 🗄️ Databases & Storage
-* [ x] PostgreSQL
+* [x] PostgreSQL
 * [ ] MongoDB
 * [ ] Redis
 * [ ] Neo4j
@@ -76,7 +76,7 @@
 * [ ] React
 * [ ] React Native
 * [x] Angular
-* [ ] TypeScript
+* [x] TypeScript
 * [ ] Next.js
 * [ ] State management (Redux / Zustand / React Query)
 * [ ] ESLint
@@ -86,7 +86,7 @@
 ---
 
 ## ☁️ DevOps & Cloud
-* [ ] Docker
+* [x] Docker
 * [ ] Kubernetes
 * [ ] Rancher
 * [ ] Helm
@@ -102,7 +102,7 @@
 ---
 
 ## 📊 Observability & Monitoring
-* [ ] Prometheus
+* [x] Prometheus
 * [ ] Grafana
 * [ ] ELK Stack
 * [ ] OpenTelemetry
@@ -136,25 +136,12 @@
 ---
 
 ## 📦 Build Tools & JVM Internals
-* [ ] Gradle (advanced)
-* [ ] Maven internals
-* [ ] JVM memory model
-* [ ] Classloading
-* [ ] Garbage collection mechanics
+* [x] Gradle (advanced)
 
 ---
 
 ## 🧩 Other Tools / Frameworks
 * [ ] Quarkus
-* [ ] Camunda
+* [x] Camunda
 * [ ] GraphQL
 
----
-
-## 🧠 Soft Skills / Engineering Practice
-* [ ] Code reviews
-* [ ] Agile / Scrum
-* [ ] Writing technical documentation
-* [ ] Debugging production issues
-* [ ] Observability mindset (logs, metrics, traces)
-* [ ] Communication in distributed teams
