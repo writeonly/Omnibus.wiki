@@ -3,12 +3,12 @@
 ## ☕ Core JVM / Backend Foundations
 * [x] Kotlin
 * [ ] Groovy
-* [ ] Spring Boot
+* [x] Spring Boot
 * [ ] Spring Security
 * [ ] Spring Authorization Server
 * [ ] Spring Cloud (ecosystem)
 * [ ] Spring Cloud Function
-* [ ] WebFlux (reactive programming)
+* [x] WebFlux (reactive programming)
 * [ ] Reactive programming (Reactor / RxJava)
 * [ ] JPA / Hibernate
 * [ ] JUnit
@@ -54,15 +54,15 @@
 ---
 
 ## 📨 Messaging & Streaming
-* [ ] Kafka
+* [x] Kafka
 * [ ] Kafka Streams
 * [ ] RabbitMQ
-* [ ] Cassandra
+* [x] Cassandra
 
 ---
 
 ## 🗄️ Databases & Storage
-* [ ] PostgreSQL
+* [ x] PostgreSQL
 * [ ] MongoDB
 * [ ] Redis
 * [ ] Neo4j
@@ -75,7 +75,7 @@
 ## 🌐 Frontend (Fullstack Support)
 * [ ] React
 * [ ] React Native
-* [ ] Angular
+* [x] Angular
 * [ ] TypeScript
 * [ ] Next.js
 * [ ] State management (Redux / Zustand / React Query)
