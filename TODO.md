@@ -1,7 +1,9 @@
+* [ ] Kotlin linter
+* [ ] TypeScript Linter
 * [ ] Testcontainers
+* [ ] Grafana
 * [ ] Redis
-* [ ] Quarkus
-* [ ] Groovy
 * [ ] RabbitMQ
 * [ ] MongoDB
-* [ ] Grafana
+* [ ] Quarkus
+* [ ] Groovy
