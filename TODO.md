@@ -4,3 +4,4 @@
 * [ ] Groovy
 * [ ] RabbitMQ
 * [ ] MongoDB
+* [ ] Grafana
