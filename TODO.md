@@ -16,4 +16,6 @@
 * [ ] ElasticSearch
 * [ ] CQRS
 * [ ] Neo4j
-
+* [ ] GraphQL
+* [ ] React 
+* [ ] React Native
