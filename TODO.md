@@ -6,4 +6,5 @@
 * [ ] RabbitMQ
 * [ ] MongoDB
 * [ ] Quarkus
+* [ ] Rancher
 * [ ] Groovy
