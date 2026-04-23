@@ -1,6 +1,7 @@
 * [ ] Kotlin linter
 * [ ] TypeScript Linter
 * [ ] Testcontainers
+* [ ] gRPC
 * [ ] Grafana
 * [ ] Redis
 * [ ] RabbitMQ
