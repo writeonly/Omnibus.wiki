@@ -15,3 +15,5 @@
 * [ ] Groovy
 * [ ] ElasticSearch
 * [ ] CQRS
+* [ ] Neo4j
+
