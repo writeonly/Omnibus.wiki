@@ -1,2 +1,3 @@
-- for User - Angular and nest.js
-- for Admin - React and next.js
+- workflow orchestator - main module - Camunda and Spring 
+- binding rule  - for real work - Drools, Functions
+- event archive - for Logs - Webflux, Kafka and Cassandra 
