@@ -3,6 +3,8 @@
 * Move all typescript subproject to one folder
 * Add linters and formaters for TypeScript (Prettier + ESLint) and Kotlin (Spotless), Detekt
 * One script to build typescript and kotlin
+* Try run everything
+
 * Integretion by gRPC
 * Angular
   * Authentication
