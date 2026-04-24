@@ -1,3 +1,4 @@
+## Small changes
 * Remember - angular and kafka first
 * Generate file with Architecture - table with name of module, description and all technologies
 * Move all typescript subproject to one folder
@@ -5,6 +6,7 @@
 * One script to build typescript and kotlin
 * Try run everything
 
+## Big Changes
 * Integretion by gRPC
 * Angular
   * Authentication
