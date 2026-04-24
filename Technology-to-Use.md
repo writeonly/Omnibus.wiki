@@ -144,4 +144,6 @@
 * [ ] Quarkus
 * [x] Camunda
 * [ ] GraphQL
+* [ ] jBPM
+* [ ] Apache Camel
 
