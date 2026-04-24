@@ -1,6 +1,7 @@
 * Generate file with Architecture - table with name of module, description and all technologies
 * Move all typescript subproject to one folder
 * Add linters for Kotlin and TypeScript
+* One script to build typescript and kotlin
 * Integretion by gRPC
 * Use Spring Authorization Server. Do we need special microserwice for Authorization?
 * Angular
