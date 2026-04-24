@@ -1,3 +1,4 @@
+* Remember - angualar and kafka first
 * Generate file with Architecture - table with name of module, description and all technologies
 * Move all typescript subproject to one folder
 * Add linters for Kotlin and TypeScript
