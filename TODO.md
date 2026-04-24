@@ -11,6 +11,7 @@
 * Angular
   * Authentication
   * RxJS
+  * BDD tests : Playwright + Cucumber
 * Camunda - flow, and when stop asking Drools
 * Drools
   * Drools with Spring Cloud Function
@@ -19,3 +20,9 @@
   * Import rules by Liquidbase 
   * Stream process. Drools should generate next bid which are pushed to frontend
   * Drools should use rabbit to send generated bid
+* Events
+  * Webflux
+  * Kafka
+  * Cassandra
+  * Camel  
+
