@@ -23,7 +23,7 @@
   * Cassandra
   * Camel  
 
-## 3. Spep - dynamic rules
+## 3. Step - dynamic rules
 * Angular 
   * Authentication
   * admin
