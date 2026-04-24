@@ -3,7 +3,6 @@
 * Add linters for Kotlin and TypeScript
 * One script to build typescript and kotlin
 * Integretion by gRPC
-* Use Spring Authorization Server. Do we need special microserwice for Authorization?
 * Angular
   * Authentication
   * RxJS
@@ -13,3 +12,4 @@
   * Drool cache rules in redis
   * Import rules by Liquidbase 
   * Stream process. Drools should generate next bid which are pushed to frontend
+  * Drools should use rabbit to send generated bid
