@@ -1,4 +1,4 @@
-## Small changes
+## 1. Step - Small Fix
 * Remember - angular and kafka first
 * Generate file with Architecture - table with name of module, description and all technologies
 * Move all typescript subproject to one folder
@@ -6,7 +6,7 @@
 * One script to build typescript and kotlin
 * Try run everything
 
-## Big Changes
+## 2. Step - First Implementation
 * Integretion by gRPC
 * Angular
   * Authentication
@@ -26,3 +26,9 @@
   * Cassandra
   * Camel  
 
+## 3. Spep - dynamic rules
+* Angular 
+ * admin
+ * Users
+* Drools 
+  * Drools read rules from database
