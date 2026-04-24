@@ -11,6 +11,7 @@
 * Angular
   * Authentication
   * RxJS
+* Camunda - flow, and when stop asking Drools
 * Drools
   * Drools with Spring Cloud Function
   * Drools read rules from database
