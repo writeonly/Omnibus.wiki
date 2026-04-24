@@ -1,3 +1,5 @@
+- frontend - angular
+- bff - nest.js
 - workflow orchestator - main module - Camunda and Spring 
 - binding rule  - for real work - Drools, Functions
 - event archive - for Logs - Webflux, Kafka and Cassandra 
