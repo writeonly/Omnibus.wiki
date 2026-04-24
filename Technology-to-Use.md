@@ -142,7 +142,7 @@
 
 ## 🧩 Other Tools / Frameworks
 * [ ] Quarkus
-* [x] Camunda
+* [x] Camunda vs jBPM vs Flowable
 * [ ] GraphQL
 * [ ] jBPM
 * [ ] Apache Camel
