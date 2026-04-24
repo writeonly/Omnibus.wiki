@@ -9,8 +9,8 @@
 ## 2. Step - First Implementation
 * Integretion by gRPC
 * Angular
-  * RxJS
   * BDD tests : Playwright + Cucumber
+  * RxJS
 * Camunda - flow, and when stop asking Drools
 * Drools
   * Drools with Spring Cloud Function
