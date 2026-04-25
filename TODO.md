@@ -1,6 +1,7 @@
 ## 1. Step - Small Fix
 * Remember - angular and kafka first
 * One script to build typescript and kotlin
+* It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Add common logs
 * Add kubernetes: kind + kubectl + helm
 
