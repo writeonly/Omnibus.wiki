@@ -7,6 +7,7 @@
 * Try run everything
 
 ## 2. Step - First Implementation
+* Add kubernetes
 * Integretion by gRPC
 * Angular
   * BDD tests : Playwright + Cucumber
