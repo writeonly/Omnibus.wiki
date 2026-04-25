@@ -1,7 +1,7 @@
 ## 1. Step - Small Fix
 * Remember - angular and kafka first
 * One script to build typescript and kotlin
-* Try run everything
+* Add common logs
 * Add kubernetes: kind + kubectl + helm
 
 ## 2. Step - First Implementation
