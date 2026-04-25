@@ -2,9 +2,9 @@
 * Remember - angular and kafka first
 * One script to build typescript and kotlin
 * Try run everything
+* Add kubernetes: kind + kubectl + helm
 
 ## 2. Step - First Implementation
-* Add kubernetes
 * Integretion by gRPC
 * Angular
   * BDD tests : Playwright + Cucumber
