@@ -1,8 +1,7 @@
 ## 1. Step - Small Fix
 * Remember - angular and kafka first
 * One script to build typescript and kotlin
-* Use signal for angular
-* Use Angular Material for scss
+* Use Reactive Forms + Angular Material
 * It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
