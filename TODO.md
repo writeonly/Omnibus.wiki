@@ -12,17 +12,19 @@
 * Angular
   * BDD tests : Playwright + Cucumber
   * RxJS
-* Camunda - flow, and when stop asking Drools
-* Drools
+* Event archiver - 8081
+  * Webflux
+  * Kafka
+  * Cassandra
+  * Camel
+* Camunda - 8082
+ * flow, and when stop asking Drools
+* Drools - 8083
   * Drools with Spring Cloud Function
   * Drool cache rules in redis
   * Stream process. Drools should generate next bid which are pushed to frontend
   * Drools should use rabbit to send generated bid
-* Events
-  * Webflux
-  * Kafka
-  * Cassandra
-  * Camel  
+
 
 ## 3. Step - dynamic rules
 * Angular 
