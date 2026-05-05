@@ -30,6 +30,7 @@
 * [ ] Jasmine / Jest
 * [ ] Kotlin Linter / ESLint
 * [ ] TDD (Test Driven Development)
+* [ ] MockMVC
 
 ---
 
