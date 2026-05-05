@@ -23,13 +23,14 @@
   * Kafka
   * Cassandra
   * Camel
-* Drools - 8082
+* DMN - 8082
   * Drools with Spring Cloud Function
   * Drool cache rules in redis
   * Stream process. Drools should generate next bid which are pushed to frontend
   * Drools should use rabbit to send generated bid
 * Camunda - 80823
   * flow, and when stop asking Drools
+* BPM
 
 
 ## 3. Step - dynamic rules
