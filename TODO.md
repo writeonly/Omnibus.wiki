@@ -5,6 +5,7 @@
 * It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
+* Add next.js for react
 
 
 ## 2. Step - First Implementation
