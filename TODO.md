@@ -5,11 +5,16 @@
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
+* Add Spring Boot Actuator
 
 
 ## 2. Step - First Implementation
-* Add sign up and sign in
-* Check history of user
+* Accounts
+  * Add sign up and sign in
+  * Check history of user
+  * Use JWT
+  * Use Spring Security
+  * Use Spring Authorization Server
 * Angular
   * BDD tests : Playwright + Cucumber
   * RxJS
