@@ -8,6 +8,7 @@
 * [ ] Spring Authorization Server
 * [ ] Spring Cloud (ecosystem)
 * [ ] Spring Cloud Function
+* [ ] Spring Boot ActuatorSpring Boot Actuator
 * [x] WebFlux (reactive programming)
 * [ ] Reactive programming (Reactor / RxJava)
 * [ ] JPA / Hibernate
