@@ -8,6 +8,8 @@
 
 
 ## 2. Step - First Implementation
+* Add sign up and sign in
+* Check history of user
 * Angular
   * BDD tests : Playwright + Cucumber
   * RxJS
