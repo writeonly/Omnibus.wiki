@@ -6,7 +6,7 @@
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
 * Add Spring Boot Actuator
-
+* Check all ports. What is the most important? What shoud be in which port?
 
 ## 2. Step - First Implementation
 * Accounts
