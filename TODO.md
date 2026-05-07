@@ -9,6 +9,8 @@
 * Check all ports. What is the most important? What shoud be in which port?
 * Spring Cloud Gateway
 * Spring Cloud LoadBalancer
+* Spring Cloud Config Server
+
 
 ## 2. Step - First Implementation
 * Accounts
