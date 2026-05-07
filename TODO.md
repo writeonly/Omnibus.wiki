@@ -8,6 +8,7 @@
 * Add Spring Boot Actuator
 * Check all ports. What is the most important? What shoud be in which port?
 * Spring Cloud Gateway
+* Spring Cloud LoadBalancer
 
 ## 2. Step - First Implementation
 * Accounts
