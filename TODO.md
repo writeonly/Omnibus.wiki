@@ -11,6 +11,7 @@
 * Spring Cloud LoadBalancer
 * Spring Cloud Config Server
 * Spring Cloud Sleuth
+* Spring Cloud Stream
 
 
 ## 2. Step - First Implementation
