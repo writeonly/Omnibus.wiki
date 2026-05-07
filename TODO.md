@@ -1,5 +1,5 @@
 ## 1. Step - Small Fix
-* Remember - Angular, Kafka and Spring Cloud Gateway first
+* Remember - Spring Cloud, Angular, Kafka first
 * One script to build typescript and kotlin
 * It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Use mongo, no cassandra
