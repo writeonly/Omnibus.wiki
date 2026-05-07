@@ -10,6 +10,7 @@
 * Spring Cloud Gateway
 * Spring Cloud LoadBalancer
 * Spring Cloud Config Server
+* Spring Cloud Sleuth
 
 
 ## 2. Step - First Implementation
