@@ -1,5 +1,6 @@
 ## 1. Step - Small Fix
 * Remember - Spring Cloud, Angular, Kafka first
+* 8180 for keycloak
 * One script to build typescript and kotlin
 * It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Use mongo, no cassandra
