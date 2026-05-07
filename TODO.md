@@ -12,6 +12,8 @@
 * Spring Cloud Config Server
 * Spring Cloud Sleuth
 * Spring Cloud Stream
+* Spring Cloud Function
+* Spring Cloud Kubernetes
 
 
 ## 2. Step - First Implementation
