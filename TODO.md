@@ -2,6 +2,7 @@
 * Remember - Spring Cloud, Angular, Kafka first
 * Check structure of project. Clean up
 * 8180 for keycloak
+* Spring Cloud Config Server
 * One script to build typescript and kotlin
 * It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Use mongo, no cassandra
