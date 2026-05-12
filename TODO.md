@@ -17,6 +17,7 @@
 * Spring Cloud Stream
 * Spring Cloud Function
 * Spring Cloud Kubernetes
+* Spring Cloud Bus
 
 
 ## 2. Step - First Implementation
