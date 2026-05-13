@@ -8,7 +8,7 @@
 * Add next.js for react
 * Spring Cloud Config Server
 * Spring Cloud LoadBalancer
-* Spring Cloud Sleuth
+* Spring Cloud Sleuth, Micrometer Tracing
 * Spring Cloud Stream
 * Spring Cloud Function
 * Spring Cloud Kubernetes
