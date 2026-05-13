@@ -1,5 +1,6 @@
 ## 1. Step - Small Fix
 * Remember - Spring Cloud, Angular, Kafka first
+* Rewrite workflow-engine to Kogito
 * Check structure of project. Clean up
 * 8180 for keycloak
 * Lombok
@@ -11,9 +12,7 @@
 * Add next.js for react
 * Add Spring Boot Actuator
 * Check all ports. What is the most important? What shoud be in which port?
-* Spring Cloud Gateway
 * Spring Cloud LoadBalancer
-* Spring Cloud Config Server
 * Spring Cloud Sleuth
 * Spring Cloud Stream
 * Spring Cloud Function
