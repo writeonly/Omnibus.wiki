@@ -2,7 +2,6 @@
 * Remember - Spring Cloud, Angular, Kafka first
 * Rewrite workflow-engine to Kogito
 * Check structure of project. Clean up
-* Lombok
 * It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
