@@ -6,7 +6,6 @@
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
-* Add Spring Boot Actuator
 * Spring Cloud Config Server
 * Spring Cloud LoadBalancer
 * Spring Cloud Sleuth
