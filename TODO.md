@@ -2,16 +2,13 @@
 * Remember - Spring Cloud, Angular, Kafka first
 * Rewrite workflow-engine to Kogito
 * Check structure of project. Clean up
-* 8180 for keycloak
 * Lombok
-* Spring Cloud Config Server
-* One script to build typescript and kotlin
 * It is too havy, we have to remove nginx, cassandra, kafka and archive
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
 * Add Spring Boot Actuator
-* Check all ports. What is the most important? What shoud be in which port?
+* Spring Cloud Config Server
 * Spring Cloud LoadBalancer
 * Spring Cloud Sleuth
 * Spring Cloud Stream
