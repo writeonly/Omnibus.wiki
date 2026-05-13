@@ -7,12 +7,12 @@
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
 * Spring Cloud Config Server
+* Spring Cloud Bus
 * Spring Cloud LoadBalancer
 * Spring Cloud Sleuth, Micrometer Tracing
 * Spring Cloud Stream
 * Spring Cloud Function
 * Spring Cloud Kubernetes
-* Spring Cloud Bus
 
 
 ## 2. Step - First Implementation
