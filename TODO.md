@@ -13,6 +13,7 @@
 * BFF
   * Convert http to grpc
 * Swing client
+* Spring Cloud Netflix Eureka
 * Spring Cloud Config Server
   * Use Kafka
   * Use Spring Cloud Bus
