@@ -5,7 +5,7 @@
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
-* Spring Cloud Stream
+
 * Spring Cloud Kubernetes
 
 ## 2. Step - First Implementation
@@ -25,6 +25,7 @@
 * Api Gateway
   * Use Spring Cloud LoadBalancer
   * Use Spring Security
+  * Spring Cloud Stream
 * Drools - 8081
   * Spring Cloud Function
   * Drools with Spring Cloud Function
