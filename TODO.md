@@ -9,12 +9,9 @@
 * Spring Cloud Sleuth, Micrometer Tracing
 * Spring Cloud Stream
 * Spring Cloud Kubernetes
+* Spring Boot Resource Server
 
 ## 2. Step - First Implementation
-* Accounts
-  * Add sign up and sign in
-  * Check history of user
-  * Use JWT
 * Angular
   * BDD tests : Playwright + Cucumber
   * RxJS
@@ -23,6 +20,10 @@
 * Swing client
 * Spring Cloud Config Server
   * Spring Cloud Bus
+* Spring Authorization Server
+  * Add sign up and sign in
+  * Check history of user
+  * Use JWT
 * Api Gateway
   * Use Spring Cloud LoadBalancer
   * Use Spring Security
