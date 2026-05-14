@@ -6,10 +6,8 @@
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
-* Spring Cloud Sleuth, Micrometer Tracing
 * Spring Cloud Stream
 * Spring Cloud Kubernetes
-* Spring Boot Resource Server
 
 ## 2. Step - First Implementation
 * Angular
@@ -41,6 +39,8 @@
   * Kafka
   * Cassandra
   * Camel
+* Obs
+  * Spring Cloud Sleuth, Micrometer Tracing
 
 ## 3. Step - dynamic rules
 * Angular 
