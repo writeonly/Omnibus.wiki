@@ -14,6 +14,7 @@
   * Convert http to grpc
 * Swing client
 * Spring Cloud Netflix Eureka
+  * Eureka vs Spring Cloud Gateway discovery
 * Spring Cloud Config Server
   * Use Kafka
   * Use Spring Cloud Bus
