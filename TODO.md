@@ -18,12 +18,12 @@
   * Spring Cloud Bus
   * Spring Cloud Kubernetes
 * Spring Authorization Server
-  * Spring Boot Resource Server
   * Add sign up and sign in
   * Check history of user
   * Use JWT
 * Api Gateway
   * Use Spring Cloud LoadBalancer
+  * Spring Boot Resource Server
   * Use Spring Security
   * Spring Cloud Stream
 * Drools - 8081
