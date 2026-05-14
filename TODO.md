@@ -14,20 +14,20 @@
   * Convert http to grpc
 * Swing client
 * Spring Cloud Config Server
-  * Spring Cloud Bus
-  * Spring Cloud Kubernetes
   * Use Kafka
+  * Use Spring Cloud Bus
+  * It is alternative for Consul and Spring Cloud Kubernetes
 * Spring Authorization Server
   * Use Posgres
   * Use Redis
-  * Add sign up and sign in
-  * Check history of user
-  * Use JWT
+  * It is alternative for Keycloak
 * Api Gateway
+  * Convert gRPC to Stream
   * Use Spring Cloud LoadBalancer
-  * Spring Boot Resource Server
+  * Use Spring Boot Resource Server
   * Use Spring Security
-  * Spring Cloud Stream
+  * Use Spring Cloud Stream
+  * Use Kafka
 * Drools - 8081
   * Spring Cloud Function
   * Drools with Spring Cloud Function
@@ -44,11 +44,3 @@
 * Obs
   * Spring Cloud Sleuth, Micrometer Tracing
 
-## 3. Step - dynamic rules
-* Angular 
-  * Authentication
-  * admin
-  * Users
-* Drools 
-  * Drools read rules from database
-  * Import rules by Liquidbase 
