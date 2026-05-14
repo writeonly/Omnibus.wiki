@@ -6,7 +6,6 @@
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
 
-
 ## 2. Step - First Implementation
 * Angular
   * BDD tests : Playwright + Cucumber
@@ -17,7 +16,10 @@
 * Spring Cloud Config Server
   * Spring Cloud Bus
   * Spring Cloud Kubernetes
+  * Use Kafka
 * Spring Authorization Server
+  * Use Posgres
+  * Use Redis
   * Add sign up and sign in
   * Check history of user
   * Use JWT
