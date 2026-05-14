@@ -6,7 +6,6 @@
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
 
-* Spring Cloud Kubernetes
 
 ## 2. Step - First Implementation
 * Angular
@@ -17,6 +16,7 @@
 * Swing client
 * Spring Cloud Config Server
   * Spring Cloud Bus
+  * Spring Cloud Kubernetes
 * Spring Authorization Server
   * Spring Boot Resource Server
   * Add sign up and sign in
