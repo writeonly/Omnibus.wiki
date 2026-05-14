@@ -14,31 +14,35 @@
 * Spring Cloud Function
 * Spring Cloud Kubernetes
 
-
 ## 2. Step - First Implementation
 * Accounts
   * Add sign up and sign in
   * Check history of user
   * Use JWT
-  * Use Spring Security
-  * Use Spring Authorization Server
 * Angular
   * BDD tests : Playwright + Cucumber
   * RxJS
-* Event archiver - 8081
-  * Webflux
-  * Kafka
-  * Cassandra
-  * Camel
-* DMN - 8082
+* BFF
+  * Convert http to grpc
+* Swing client
+* Spring Cloud Config Server
+  * Spring Cloud Bus
+* Api Gateway
+  * Use Spring Security
+  * Use Spring Authorization Server
+  * Use Spring Cloud LoadBalancer
+* Drools - 8081
   * Drools with Spring Cloud Function
   * Drool cache rules in redis
   * Stream process. Drools should generate next bid which are pushed to frontend
   * Drools should use rabbit to send generated bid
-* Camunda - 80823
+* Kogito - 8082
   * flow, and when stop asking Drools
-* BPM
-
+* Event archiver - 8083
+  * Webflux
+  * Kafka
+  * Cassandra
+  * Camel
 
 ## 3. Step - dynamic rules
 * Angular 
