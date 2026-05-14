@@ -6,12 +6,8 @@
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
-* Spring Cloud Config Server
-* Spring Cloud Bus
-* Spring Cloud LoadBalancer
 * Spring Cloud Sleuth, Micrometer Tracing
 * Spring Cloud Stream
-* Spring Cloud Function
 * Spring Cloud Kubernetes
 
 ## 2. Step - First Implementation
@@ -28,10 +24,11 @@
 * Spring Cloud Config Server
   * Spring Cloud Bus
 * Api Gateway
+  * Use Spring Cloud LoadBalancer
   * Use Spring Security
   * Use Spring Authorization Server
-  * Use Spring Cloud LoadBalancer
 * Drools - 8081
+  * Spring Cloud Function
   * Drools with Spring Cloud Function
   * Drool cache rules in redis
   * Stream process. Drools should generate next bid which are pushed to frontend
