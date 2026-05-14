@@ -19,7 +19,7 @@
 * Spring Cloud Netflix Eureka
   * Eureka vs Spring Cloud Gateway discovery
 * Spring Cloud Config Server
-  * Use Kafka
+  * Use RabbitMQ
   * Use Spring Cloud Bus
   * It is alternative for Consul and Spring Cloud Kubernetes
 * Spring Authorization Server
@@ -27,6 +27,7 @@
   * Use Redis
   * It is alternative for Keycloak
 * Api Gateway
+  * Convert http to grpc
   * Convert gRPC to Stream
   * Use Spring Cloud LoadBalancer
   * Use Spring Boot Resource Server
