@@ -1,8 +1,7 @@
 ## 1. Step - Small Fix
 * Remember - Spring Cloud, Angular, Kafka first
-* Rewrite workflow-engine to Kogito
 * Check structure of project. Clean up
-* It is too havy, we have to remove nginx, cassandra, kafka and archive
+* It is too havy, we have to remove nginx, cassandra
 * Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
