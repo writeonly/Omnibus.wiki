@@ -34,6 +34,7 @@
   * Use Spring Security
   * Use Spring Cloud Stream
   * Use Kafka
+  * Use Spring for GraphQL
 * Drools - 8081
   * Spring Cloud Function
   * Drools with Spring Cloud Function
