@@ -2,6 +2,7 @@
 * Remember - Spring Cloud, Angular, Kafka first
 * use pure kotlin
 * use vavr
+* use arrow
 * Check structure of project. Clean up
 * It is too havy, we have to remove nginx, cassandra
 * Use mongo, no cassandra
