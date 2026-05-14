@@ -42,6 +42,7 @@
 * Kogito - 8082
   * flow, and when stop asking Drools
 * Event archiver - 8083
+  * Spring Integration
   * Webflux
   * Kafka
   * Cassandra
