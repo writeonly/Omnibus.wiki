@@ -57,4 +57,6 @@
 * All Kotlin microservices shoud use Config Server
 * All Kotlin microservices shoud use Eureca Server
 * Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
-* Add registration to Frontend Angular: Client -> Angular -> http -> BFF -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
+* Add registration flow: Client -> Angular -> http -> BFF -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
+* Add Login flow: Client -> Angular -> http -> BFF -> Auth Server -> Keycloak -> JWT
+* Add Logout flow: Client -> BFF -> Auth Server -> Keycloak logout + blacklist
