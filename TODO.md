@@ -34,22 +34,22 @@
   * Use Spring Security
   * Use Spring Cloud Stream
   * Use Spring for GraphQL
-* User service
-  * Add Registration
-* Drools - 8081
-  * Spring Cloud Function
-  * Drools with Spring Cloud Function
-  * Drool cache rules in redis
-  * Stream process. Drools should generate next bid which are pushed to frontend
-  * Drools should use rabbit to send generated bid
-* Kogito - 8082
-  * flow, and when stop asking Drools
-* Event archiver - 8083
+* Audit Server - 8081
   * Spring Integration
   * Webflux
   * Kafka
   * Cassandra
   * Camel
+* User service - 8082
+  * Add Registration
+* Drools - 8083
+  * Spring Cloud Function
+  * Drools with Spring Cloud Function
+  * Drool cache rules in redis
+  * Stream process. Drools should generate next bid which are pushed to frontend
+  * Drools should use rabbit to send generated bid
+* Kogito - 8084
+  * flow, and when stop asking Drools
 * Obs
   * Spring Cloud Sleuth, Micrometer Tracing
 
