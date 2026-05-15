@@ -53,6 +53,7 @@
   * Spring Cloud Sleuth, Micrometer Tracing
 
 ## 3. Big things to check
+* Do not use cassandra, use mongo
 * Change services to core
 * Split core to services and servers
 * Services should use Spring Function
