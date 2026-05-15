@@ -5,38 +5,37 @@
 * use arrow
 * Check structure of project. Clean up
 * It is too havy, we have to remove nginx, cassandra
-* Use mongo, no cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
 
 ## 2. Step - First Implementation
 * Angular
+  * Add registration
+  * Add login
   * BDD tests : Playwright + Cucumber
   * RxJS
 * React
+  * Follow Angular
 * BFF
-* Spring Cloud Config Server
-  * Use RabbitMQ
-  * Use Spring Cloud Bus
-  * It is alternative for Consul and Spring Cloud Kubernetes
 * Swing client
+  * Follow React
+* Spring Cloud Config Server
+  * Check is every microservice use Config server
 * Spring Cloud Netflix Eureka
-  * Eureka vs Spring Cloud Gateway discovery
+  * Check is every microservice use Eureca server
 * Spring Authorization Server
-  * Use Posgres
-  * Use Redis
-  * It is alternative for Keycloak
+  * Use Keycloak
+  * Cache logout users in Redis
 * Api Gateway
   * Convert http to grpc
-  * Convert gRPC to Stream
+  * Log everything to Kafka
   * Use Spring Cloud LoadBalancer
   * Use Spring Boot Resource Server
   * Use Spring Security
   * Use Spring Cloud Stream
-  * Use Kafka
   * Use Spring for GraphQL
-* Audit service
 * User service
+  * Add Registration
 * Drools - 8081
   * Spring Cloud Function
   * Drools with Spring Cloud Function
