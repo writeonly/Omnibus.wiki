@@ -34,6 +34,7 @@
   * Use Spring Cloud Stream
   * Use Spring for GraphQL
 * Audit Server - 8081
+  * mongo elastic postres search
   * Spring Integration
   * Webflux
   * Kafka
