@@ -13,14 +13,15 @@
 * Angular
   * BDD tests : Playwright + Cucumber
   * RxJS
+* React
 * BFF
-* Swing client
-* Spring Cloud Netflix Eureka
-  * Eureka vs Spring Cloud Gateway discovery
 * Spring Cloud Config Server
   * Use RabbitMQ
   * Use Spring Cloud Bus
   * It is alternative for Consul and Spring Cloud Kubernetes
+* Swing client
+* Spring Cloud Netflix Eureka
+  * Eureka vs Spring Cloud Gateway discovery
 * Spring Authorization Server
   * Use Posgres
   * Use Redis
@@ -34,6 +35,8 @@
   * Use Spring Cloud Stream
   * Use Kafka
   * Use Spring for GraphQL
+* Audit service
+* User service
 * Drools - 8081
   * Spring Cloud Function
   * Drools with Spring Cloud Function
