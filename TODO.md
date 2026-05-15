@@ -4,7 +4,6 @@
 * use vavr
 * use arrow
 * Check structure of project. Clean up
-* It is too havy, we have to remove nginx, cassandra
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
 
@@ -53,7 +52,7 @@
 * Obs
   * Spring Cloud Sleuth, Micrometer Tracing
 
-3. Big things to check
+## 3. Big things to check
 * Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
 * All Kotlin microservices shoud use Config Server
 * All Kotlin microservices shoud use Eureca Server
