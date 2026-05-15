@@ -6,6 +6,7 @@
 * Check structure of project. Clean up
 * Add kubernetes: kind + kubectl + helm
 * Add next.js for react
+* less memory for microservices
 
 ## 2. Step - First Implementation
 * Angular
