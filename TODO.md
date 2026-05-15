@@ -54,7 +54,7 @@
   * Spring Cloud Sleuth, Micrometer Tracing
 
 3. Big things to check
-* Only Api-Gateway and Uuth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
+* Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
 * All Kotlin microservices shoud use Config Server
 * All Kotlin microservices shoud use Eureca Server
 * Add registration to Frontend Angular: Client -> Angular -> http -> BFF -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
