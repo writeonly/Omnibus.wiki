@@ -53,6 +53,8 @@
   * Spring Cloud Sleuth, Micrometer Tracing
 
 ## 3. Big things to check
+* Change services to core
+* Split core to services and servers
 * Services should use Spring Function
 * Servers should use WebFlux
 * Integrate event-archiver with audit-service
