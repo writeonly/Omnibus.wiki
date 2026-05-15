@@ -14,7 +14,6 @@
   * BDD tests : Playwright + Cucumber
   * RxJS
 * BFF
-  * Convert http to grpc
 * Swing client
 * Spring Cloud Netflix Eureka
   * Eureka vs Spring Cloud Gateway discovery
