@@ -53,6 +53,8 @@
   * Spring Cloud Sleuth, Micrometer Tracing
 
 ## 3. Big things to check
+* Services should use Spring Function
+* Servers should use WebFlux
 * Integrate event-archiver with audit-service
 * Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
 * All Kotlin microservices shoud use Config Server
