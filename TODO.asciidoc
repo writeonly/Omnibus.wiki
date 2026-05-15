@@ -68,3 +68,4 @@
 * Add Login flow: Client -> Angular -> http -> BFF -> Auth Server -> Keycloak -> JWT
 * Add Logout flow: Client -> BFF -> Auth Server -> Keycloak logout + blacklist
 * healthcheck for all srvices
+* ES cars
