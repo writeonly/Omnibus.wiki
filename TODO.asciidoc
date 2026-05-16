@@ -8,6 +8,7 @@
 * Add next.js for react
 * less memory for microservices
 * redpandas vs kafka
+* ScyllaDB va cassandra
 
 ## 2. Step - First Implementation
 * Angular
