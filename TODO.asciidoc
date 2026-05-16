@@ -9,7 +9,7 @@
 * less memory for microservices
 * redpandas vs kafka
 * ScyllaDB va cassandra
-* profiles: first, follow,     feather
+* profiles: first, follow,     flame
 
 ## 2. Step - First Implementation
 * Angular
