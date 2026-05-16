@@ -1,11 +1,7 @@
+Remember - Spring Cloud, Angular, Kafka first
+
 ## 1. Step - Small Fix
-* Remember - Spring Cloud, Angular, Kafka first
-* use pure kotlin
-* use vavr
-* use arrow
 * Check structure of project. Clean up
-* Add kubernetes: kind + kubectl + helm
-* Add next.js for react
 * less memory for microservices
 * redpandas vs kafka
 * ScyllaDB va cassandra
@@ -13,6 +9,25 @@
   * first - enterprise origin version 
   * follow - light alternative native version, with the same api
   * false - lighter start up version
+* use pure kotlin
+* use vavr
+* use arrow
+* Add feature flag: light-full. Light do not use Kafka, elastic search, Cassandra, mongo.
+* Do not use cassandra, use mongo
+* Change services to core
+* Split core to services and servers
+* Services should use Spring Function
+* Servers should use WebFlux
+* Integrate event-archiver with audit-service
+* Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
+* All Kotlin microservices shoud use Config Server
+* All Kotlin microservices shoud use Eureca Server
+* Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
+* Add registration flow: Client -> Angular -> http -> BFF -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
+* Add Login flow: Client -> Angular -> http -> BFF -> Auth Server -> Keycloak -> JWT
+* Add Logout flow: Client -> BFF -> Auth Server -> Keycloak logout + blacklist
+* healthcheck for all sevices
+* ES cqrs
 
 ## 2. Step - First Implementation
 * Angular
@@ -22,6 +37,7 @@
   * RxJS
 * React
   * Follow Angular
+  * Add Nest.js
 * BFF
 * Swing client
   * Follow React
@@ -59,21 +75,7 @@
   * flow, and when stop asking Drools
 * Obs
   * Spring Cloud Sleuth, Micrometer Tracing
+* All
+  * Add kubernetes: kind + kubectl + helm
 
-## 3. Big things to check
-* Add feature flag: light-full. Light do not use Kafka, elastic search, Cassandra, mongo.
-* Do not use cassandra, use mongo
-* Change services to core
-* Split core to services and servers
-* Services should use Spring Function
-* Servers should use WebFlux
-* Integrate event-archiver with audit-service
-* Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
-* All Kotlin microservices shoud use Config Server
-* All Kotlin microservices shoud use Eureca Server
-* Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
-* Add registration flow: Client -> Angular -> http -> BFF -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
-* Add Login flow: Client -> Angular -> http -> BFF -> Auth Server -> Keycloak -> JWT
-* Add Logout flow: Client -> BFF -> Auth Server -> Keycloak logout + blacklist
-* healthcheck for all srvices
-* ES cars
+
