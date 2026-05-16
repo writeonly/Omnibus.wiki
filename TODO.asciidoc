@@ -11,8 +11,8 @@
 * ScyllaDB va cassandra
 * profiles: 
   * first - enterprise origin version 
-  * follow - alternative native version, with the same api
-  * false - start up version
+  * follow - light alternative native version, with the same api
+  * false - lighter start up version
 
 ## 2. Step - First Implementation
 * Angular
