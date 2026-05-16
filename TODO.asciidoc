@@ -55,6 +55,7 @@
   * Spring Cloud Sleuth, Micrometer Tracing
 
 ## 3. Big things to check
+* Add feature flag: light-full. Light do not use Kafka, elastic search, Cassandra, mongo.
 * Do not use cassandra, use mongo
 * Change services to core
 * Split core to services and servers
