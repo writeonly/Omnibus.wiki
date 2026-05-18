@@ -2,7 +2,6 @@ Remember - Spring Cloud, Angular, Kafka first
 
 ## 1. Step - Small Fix
 
-* Check structure of project. Clean up
 * Change services to core
 * Split core to services and servers
 * Services should use Spring Function
