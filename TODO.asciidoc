@@ -4,6 +4,7 @@
 * Servers should use WebFlux
 * Integrate event-archiver with audit-service
 * Add Cucamber and Selenium
+* Add MQTT
 
 ## 2. Step - big fix
 
