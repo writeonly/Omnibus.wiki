@@ -3,6 +3,7 @@
 * Services should use Spring Function
 * Servers should use WebFlux
 * Integrate event-archiver with audit-service
+* Add Cucamber and Selenium
 
 ## 2. Step - big fix
 
