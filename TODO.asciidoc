@@ -1,5 +1,8 @@
 ## 1. Step - Small Fix
-* Remember - Spring Cloud, Angular, Kafka first
+* Remember - Spring Cloud, React, Kafka first
+* generate mobile client
+* rewrite react to kotlin.js
+* add next.js
 * Services should use Spring Function
 * Servers should use WebFlux
 * Integrate event-archiver with audit-service
