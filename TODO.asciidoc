@@ -24,29 +24,20 @@
 * All Kotlin microservices shoud use Config Server
 * All Kotlin microservices shoud use Eureca Server
 * healthcheck for all sevices
+* Add smoke tests Playwright + Cucumber
 
 
 ## 3. Other plans
 
 * Angular
-  * Add registration
-  * Add login
   * BDD tests : Playwright + Cucumber
-  * RxJS
 * React
-  * Enterprise React
-  * Follow Angular
-  * Add Nest.js
 * BFF
 * Swing client
-  * Follow React
+  * Follow Angular
 * Spring Cloud Config Server
-  * Check is every microservice use Config server
 * Spring Cloud Netflix Eureka
-  * Check is every microservice use Eureca server
 * Spring Authorization Server
-  * Use Keycloak
-  * Cache logout users in Redis
 * Api Gateway
   * Convert http to grpc
   * Log everything to Kafka
