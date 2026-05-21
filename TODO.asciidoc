@@ -1,29 +1,29 @@
 ## 1. Step - Small Fix
-* Remember - Spring Cloud, React, Kafka first
-* generate mobile client
-* rewrite react to kotlin.js
-* add next.js
+* Remember - Kotlin, Angular, Kafka, Spring Cloud - first
 * Services should use Spring Function
 * Servers should use WebFlux
+* generate mobile client
+* add next.js
+* rewrite react to kotlin.js
 * Integrate event-archiver with audit-service
 * Add Cucamber and Selenium
 * Add MQTT
 * use loom for engines and services
 * use kotlin/js
+* ES cqrs
+* use pure kotlin
 
 ## 2. Step - big fix
 
-* Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
 * Clean up documentation
-* All Kotlin microservices shoud use Config Server
-* All Kotlin microservices shoud use Eureca Server
-* healthcheck for all sevices
-* Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
 * Add registration flow: Client -> Angular -> http -> BFF -> http -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
 * Add Login flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
 * Add Logout flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
-* ES cqrs
-* use pure kotlin
+* Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
+* Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
+* All Kotlin microservices shoud use Config Server
+* All Kotlin microservices shoud use Eureca Server
+* healthcheck for all sevices
 
 
 ## 3. Other plans
