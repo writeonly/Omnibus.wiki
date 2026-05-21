@@ -8,7 +8,8 @@
 * Integrate event-archiver with audit-service
 * Add Cucamber and Selenium
 * Add MQTT
-* use loom
+* use loom for engines and services
+* use kotlin/js
 
 ## 2. Step - big fix
 
