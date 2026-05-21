@@ -8,6 +8,7 @@
 * Integrate event-archiver with audit-service
 * Add Cucamber and Selenium
 * Add MQTT
+* use loom
 
 ## 2. Step - big fix
 
