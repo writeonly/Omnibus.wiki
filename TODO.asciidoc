@@ -15,8 +15,8 @@
 * healthcheck for all sevices
 * Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
 * Add registration flow: Client -> Angular -> http -> BFF -> http -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
-* Add Login flow: Client -> Angular -> http -> BFF -> Auth Server -> Keycloak -> JWT
-* Add Logout flow: Client -> BFF -> Auth Server -> Keycloak logout + blacklist
+* Add Login flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
+* Add Logout flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
 * ES cqrs
 * use pure kotlin
 
