@@ -25,6 +25,7 @@
 * All Kotlin microservices shoud use Eureca Server
 * healthcheck for all sevices
 * Add smoke tests Playwright + Cucumber
+* Diffrent config for server config locally and in dockers
 
 
 ## 3. Other plans
