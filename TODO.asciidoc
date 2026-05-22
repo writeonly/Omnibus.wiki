@@ -1,5 +1,5 @@
 ## 1. Step - Small Fix
-* Remember - Kotlin, Angular, Kafka, Spring Cloud - first
+* Remember - Kotlin, Angular, React, Spring Cloud, Kafka - first
 * Services should use Spring Function
 * Servers should use WebFlux
 * generate mobile client
@@ -20,6 +20,7 @@
 * Add Login flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
 * Add Logout flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
 * Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
+* DO not use Kafka directly 
 * Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
 * All Kotlin microservices shoud use Config Server
 * All Kotlin microservices shoud use Eureca Server
