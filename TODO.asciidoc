@@ -20,7 +20,8 @@
 * Add Login flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
 * Add Logout flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
 * Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
-* DO not use Kafka directly 
+* Nest.js should not use grpc
+* Do not use Kafka directly 
 * Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
 * All Kotlin microservices shoud use Config Server
 * All Kotlin microservices shoud use Eureca Server
@@ -31,15 +32,6 @@
 
 ## 3. Other plans
 
-* Angular
-  * BDD tests : Playwright + Cucumber
-* React
-* BFF
-* Swing client
-  * Follow Angular
-* Spring Cloud Config Server
-* Spring Cloud Netflix Eureka
-* Spring Authorization Server
 * Api Gateway
   * Convert http to grpc
   * Log everything to Kafka
