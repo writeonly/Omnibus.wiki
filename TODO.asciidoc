@@ -15,12 +15,17 @@
 
 ## 2. Step - big fix
 
+### First
 * Clean up documentation
+* Add registration flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
+* Add Login flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> Auth Server -> Keycloak -> JWT
+* Add Logout flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
+
+### Follow
 * Add registration flow: Client -> Angular -> http -> BFF -> http -> API Gateway -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
 * Add Login flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
 * Add Logout flow: Client -> Angular -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
-* Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator)
-* Nest.js should not use grpc
+* Only Api-Gateway and Auth-Server have Rest API. The rest Kotlin microservices use gRPC for busines traffic, http only for diagnostic (actuator),  Nest.js should not use grpc
 * Do not use Kafka directly 
 * Update documentation. Prefer small README.md in every module then one big on root folder or docs folder
 * All Kotlin microservices shoud use Config Server
