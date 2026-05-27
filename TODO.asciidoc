@@ -18,7 +18,7 @@
 - add mono folder in api for client, api and modulith
 
 ### Angular
-* Add registration flow: Client -> Angular frontend -> http -> BFF -> http -> API Gateway -> http modulith -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
+* Add registration flow: Client -> Angular frontend -> http -> BFF -> http -> API Gateway -> http modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (Kafka or rabbitmq) -> Auth Server -> Spring Cloud Function -> Keycloak
 * Add Login flow: Client -> Angular frontend  -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
 * Add Logout flow: Client -> Angular frontend  -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
 
