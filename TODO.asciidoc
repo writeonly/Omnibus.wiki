@@ -12,7 +12,7 @@
 * use kotlin/js
 * ES cqrs
 * use pure kotlin
-* rewrite service to quarcus
+* rewrite service to quarcus with scala
 
 ## 2. Step - big fix
 
