@@ -1,5 +1,5 @@
 ## 1. Step - Small Fix
-* Remember - Kotlin, Angular, React, Spring Cloud, Kafka - first
+* Remember - Kotlin, React, Angular, Spring Cloud, Kafka - first
 * Services should use Spring Function
 * Servers should use WebFlux
 * generate mobile client
@@ -18,20 +18,19 @@
 
 - add mono folder in api for client, api and modulith
 
-### Angular
-* Add registration flow: Client -> Angular frontend -> http -> BFF -> http -> API Gateway -> http modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (Kafka or rabbitmq) -> Auth Server -> Spring Cloud Function -> Keycloak
-* Add Login flow: Client -> Angular frontend  -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
-* Add Logout flow: Client -> Angular frontend  -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
+### React next
+* Add Login flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> Auth Server -> Keycloak -> JWT
+* Add Logout flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
 
 ### React
-* Add registration flow: Client -> React frontend -> http -> BFF -> http -> API Gateway -> http -> modulith -> gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
+* Add registration flow: Client -> React frontend -> http -> bff-nest -> http -> API Gateway -> http -> modulith -> gRPC -> UserService -> Postgre -> Outbox -> us (Kafka or RabbitMQ) -> Auth Server -> Spring Cloud Function -> Keycloak
 * Add Login flow: Client -> React frontend  -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
 * Add Logout flow: Client -> React frontend  -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
 
-### React next
-* Add registration flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> API Gateway -> http -> Modulith gRPC -> UserService -> Postgre -> Outbox -> Kafka -> Auth Server -> Spring Cloud Function -> Keycloak
-* Add Login flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> Auth Server -> Keycloak -> JWT
-* Add Logout flow: Client -> frontend react-next -> tRPC -> bff-react-next -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
+### Angular
+* Add registration flow: Client -> Angular frontend -> http -> BFF -> http -> API Gateway -> http modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (Kafka or RabbitMQ) -> Auth Server -> Spring Cloud Function -> Keycloak
+* Add Login flow: Client -> Angular frontend  -> http -> BFF -> http -> Auth Server -> Keycloak -> JWT
+* Add Logout flow: Client -> Angular frontend  -> http -> BFF -> http -> Auth Server -> Keycloak logout + blacklist (with Redis)
 
 ### Follow
 * Clean up documentation
