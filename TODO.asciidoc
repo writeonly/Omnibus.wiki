@@ -30,6 +30,7 @@
 
 ### Playwright
 Tests for:
+
 * Registration flow: Client -> frontend-react-next (frontend part) -> http -> frontend-react-next (bff part) -> http -> mono/api-gateway -> http -> mono/modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (RabbitMQ or Kafka, it shoud work with both) -> module/auth-service -> Spring Cloud Function -> Keycloak
 * Login flow: Client -> frontend-react-next (frontend part) -> tRPC -> frontend-react-next (bff part) -> http -> module/auth-service -> Keycloak -> JWT
 * Logout flow: Client -> frontend-react-next (frontend part) -> tRPC -> frontend-react-next (bff part) -> http -> module/auth-service -> Keycloak logout + blacklist (with Redis)
