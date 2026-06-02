@@ -8,10 +8,13 @@
 - Add Login flow: Client -> frontend-angular -> http -> bff-nest -> http -> module/auth-service -> Keycloak -> JWT
 - Add Logout flow: Client -> frontend-angular -> http -> bff-nest -> http -> module/auth-service -> Keycloak logout + blacklist (with Redis)
 
-### Consolidation
+## Backend
+- When user is created, notification service send e-mail
+
+### Consolidation Frontend
 - Registration
 - Login, Logout
-* Next Bid
+- Next Bid
 - Rest Bidding
 
 ### Playwright and Cucumber - tests for:
