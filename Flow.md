@@ -1,14 +1,18 @@
-## 2. Step - big fix
-
 ### React Vite
-* Add registration flow: Client -> frontend-react-vite -> http -> bff-nest -> http -> mono/api-gateway -> http -> mono/modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (RabbitMQ or Kafka) -> module/auth-service -> Spring Cloud Function -> Keycloak
-* Add Login flow: Client -> frontend-react-vite -> http -> bff-nest -> http -> module/auth-service -> Keycloak -> JWT
-* Add Logout flow: Client -> frontend-react-vite -> http -> bff-nest -> http -> module/auth-service -> Keycloak logout + blacklist (with Redis)
+- Add registration flow: Client -> frontend-react-vite -> http -> bff-nest -> http -> mono/api-gateway -> http -> mono/modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (RabbitMQ or Kafka) -> module/auth-service -> Spring Cloud Function -> Keycloak
+- Add Login flow: Client -> frontend-react-vite -> http -> bff-nest -> http -> module/auth-service -> Keycloak -> JWT
+- Add Logout flow: Client -> frontend-react-vite -> http -> bff-nest -> http -> module/auth-service -> Keycloak logout + blacklist (with Redis)
 
 ### Angular
-* Add registration flow: Client -> frontend-angular -> http -> BFF -> http -> mono/api-gateway -> http -> mono/modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (RabbitMQ or Kafka) -> module/auth-service -> Spring Cloud Function -> Keycloak
-* Add Login flow: Client -> frontend-angular -> http -> bff-nest -> http -> module/auth-service -> Keycloak -> JWT
-* Add Logout flow: Client -> frontend-angular -> http -> bff-nest -> http -> module/auth-service -> Keycloak logout + blacklist (with Redis)
+- Add registration flow: Client -> frontend-angular -> http -> BFF -> http -> mono/api-gateway -> http -> mono/modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (RabbitMQ or Kafka) -> module/auth-service -> Spring Cloud Function -> Keycloak
+- Add Login flow: Client -> frontend-angular -> http -> bff-nest -> http -> module/auth-service -> Keycloak -> JWT
+- Add Logout flow: Client -> frontend-angular -> http -> bff-nest -> http -> module/auth-service -> Keycloak logout + blacklist (with Redis)
+
+### Consolidation
+- Registration
+- Login, Logout
+* Next Bid
+- Rest Bidding
 
 ### Playwright and Cucumber - tests for:
 - Registration
@@ -16,8 +20,6 @@
 - Logout
 - Next bid
 - Rest Bidding
-
-
 
 ### Follow
 * Add healthcheck for all microservices
