@@ -1,4 +1,7 @@
+## registration
 - frontend -> auth service -> keycloak -> bus -> user service 
+- upgrade user
+
 
 ### React Vite
 - Add registration flow: Client -> frontend-react-vite -> http -> bff-nest -> http -> mono/api-gateway -> http -> mono/modulith -> gRPC -> UserService -> Postgre -> Outbox -> bus (RabbitMQ or Kafka) -> module/auth-service -> Spring Cloud Function -> Keycloak
